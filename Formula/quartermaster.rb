@@ -10,23 +10,23 @@ class Quartermaster < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/IZZY-Agency/quartermaster/releases/download/v0.6.3/quartermaster-0.6.3-macos-arm64.tar.gz"
-      sha256 "1d0149c35734087408464ed0e4d0b7e13138e62fe83629b6e021b7d09cf4b1df"
+      url "https://github.com/IZZY-Agency/quartermaster/releases/download/v0.6.4/quartermaster-0.6.4-macos-arm64.tar.gz"
+      sha256 "02be214722fccfed162a110c522eff7efb1f99eb484746533bc64a8756d0c164"
     end
     on_intel do
-      url "https://github.com/IZZY-Agency/quartermaster/releases/download/v0.6.3/quartermaster-0.6.3-macos-x86_64.tar.gz"
-      sha256 "2b927878573b8fb80b2423ee44eed5e14fb9735b679bb2c0408a3f0628a3ac49"
+      url "https://github.com/IZZY-Agency/quartermaster/releases/download/v0.6.4/quartermaster-0.6.4-macos-x86_64.tar.gz"
+      sha256 "bdeab1ced4c0b6d1a1dca7e48d64a648ff3a7eccc822e8d17a1029e10e7b0539"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/IZZY-Agency/quartermaster/releases/download/v0.6.3/quartermaster-0.6.3-linux-arm64.tar.gz"
-      sha256 "0c20af880edd71008e2306e8f1957cc4e32c37ff065a4f2f9e685e75c3b316a7"
+      url "https://github.com/IZZY-Agency/quartermaster/releases/download/v0.6.4/quartermaster-0.6.4-linux-arm64.tar.gz"
+      sha256 "440f144e13dd7feb30cd70fc00fc0367fe8d3b430c6283482e9055f49218b05e"
     end
     on_intel do
-      url "https://github.com/IZZY-Agency/quartermaster/releases/download/v0.6.3/quartermaster-0.6.3-linux-x86_64.tar.gz"
-      sha256 "3bdc3fbc810faf419669982e5fc59132e40db0850322da04921c8594bae9bf13"
+      url "https://github.com/IZZY-Agency/quartermaster/releases/download/v0.6.4/quartermaster-0.6.4-linux-x86_64.tar.gz"
+      sha256 "a385b5024536ff96069e65704c7b68c783cff31aa5a89fe4441ca5888935c259"
     end
   end
 
