@@ -1,6 +1,6 @@
 cask "ration" do
-  version "1.15.0"
-  sha256 "16f56ded12608f7533aeae061d559def795fd090f491db750060e4ba6e48eec0"
+  version "1.15.1"
+  sha256 "63215c9c483b405dbe099d4502375c67ba7f5d3118e713b6088ecf50f841fab2"
 
   url "https://github.com/IZZY-Agency/ration/releases/download/v#{version}/Ration-#{version}.dmg"
   name "Ration"
